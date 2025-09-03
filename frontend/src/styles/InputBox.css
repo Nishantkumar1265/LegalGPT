@@ -1,0 +1,100 @@
+.input-container {
+  padding: 16px;
+  background-color: #f7f7f8;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.input-box {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.input-wrapper {
+  position: relative;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  background-color: #ffffff;
+  border: 1px solid #d9d9e3;
+}
+
+.input-wrapper textarea {
+  width: 100%;
+  border: none;
+  resize: none;
+  outline: none;
+  padding: 16px 48px 16px 16px;
+  font-size: 16px;
+  line-height: 1.5;
+  min-height: 60px;
+  max-height: 200px;
+  border-radius: 8px;
+  background-color: transparent;
+}
+
+.input-wrapper textarea:disabled {
+  opacity: 0.7;
+}
+
+.input-actions {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  display: flex;
+  gap: 8px;
+}
+
+.voice-btn,
+.send-btn,
+.file-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #8e8ea0;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s ease;
+}
+
+.file-btn:hover,
+.voice-btn:hover {
+  color: #5436da;
+}
+
+.send-btn {
+  color: #5436da;
+}
+
+.send-btn:disabled,
+.file-btn:disabled,
+.voice-btn:disabled {
+  color: #8e8ea0;
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.send-btn:not(:disabled):hover {
+  color: #3a24a0;
+}
+
+.input-footer {
+  text-align: center;
+  margin-top: 12px;
+  font-size: 12px;
+  color: #8e8ea0;
+}
+
+/* Loading state animation */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.loading .send-btn {
+  animation: pulse 1.5s infinite;
+}
